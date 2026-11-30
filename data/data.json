@@ -14,7 +14,7 @@
     "name": "בנק ישראל - ריבית בנק ישראל (API רשמי), החלטה מ-23.11.2026",
     "url": "https://www.boi.org.il/PublicApi/GetInterest"
    },
-   "checked": "2026-11-23",
+   "checked": "2026-11-30",
    "effective": "2026-09-01",
    "next_review": "2027-01-04",
    "group": "נתונים חודשיים",
@@ -79,7 +79,7 @@
     "url": "https://www.cbs.gov.il/he/mediarelease/Madad/Pages/2026/%D7%9E%D7%93%D7%93-%D7%94%D7%9E%D7%97%D7%99%D7%A8%D7%99%D7%9D-%D7%9C%D7%A6%D7%A8%D7%9B%D7%9F-%D7%90%D7%95%D7%A7%D7%98%D7%95%D7%91%D7%A8-2026.aspx",
     "also": "https://www.cbs.gov.il/he/mediarelease/Madad/DocLib/2026/326/10_26_326b.pdf"
    },
-   "checked": "2026-11-23",
+   "checked": "2026-11-30",
    "effective": "2026-11-15",
    "next_review": "2026-12-15",
    "group": "נתונים חודשיים",
